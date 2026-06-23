@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopSphere - E-Commerce Store</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">🛍 ShopSphere</div>
+
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Orders</a></li>
+        <li><a href="#">Admin</a></li>
+    </ul>
+
+    <div class="cart-icon">
+        🛒 <span id="cartCount">0</span>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Discover Amazing Products</h1>
+        <p>Modern E-Commerce Platform with Smart Shopping Experience</p>
+        <button>Shop Now</button>
+    </div>
+</section>
+
+<section class="stats">
+    <div class="stat-card">
+        <h2>500+</h2>
+        <p>Products</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>1000+</h2>
+        <p>Customers</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>250+</h2>
+        <p>Orders</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>4.9★</h2>
+        <p>Rating</p>
+    </div>
+</section>
+
+<section class="products">
+
+<h2>Featured Products</h2>
+
+<div class="product-grid">
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="">
+<h3>Nike Shoes</h3>
+<p>₹2999</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="">
+<h3>Smart Watch</h3>
+<p>₹4999</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500" alt="">
+<h3>iPhone</h3>
+<p>₹69999</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="">
+<h3>Headphones</h3>
+<p>₹1999</p>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+
+</div>
+</section>
+
+<section class="checkout-section">
+
+<h2>Checkout</h2>
+
+<div class="checkout-card">
+
+<input type="text" placeholder="Full Name">
+<input type="email" placeholder="Email">
+<input type="text" placeholder="Address">
+
+<button onclick="placeOrder()">
+Place Order
+</button>
+
+</div>
+
+</section>
+
+<section class="orders">
+
+<h2>Order Tracking</h2>
+
+<div class="order-card">
+<p>Order ID : #ORD12345</p>
+<p>Status : 🚚 Out For Delivery</p>
+</div>
+
+</section>
+
+<section class="admin">
+
+<h2>Admin Dashboard</h2>
+
+<div class="admin-grid">
+
+<div class="admin-card">
+<h3>Total Products</h3>
+<h1>500</h1>
+</div>
+
+<div class="admin-card">
+<h3>Total Orders</h3>
+<h1>250</h1>
+</div>
+
+<div class="admin-card">
+<h3>Revenue</h3>
+<h1>₹5.2L</h1>
+</div>
+
+<div class="admin-card">
+<h3>Users</h3>
+<h1>1000</h1>
+</div>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
